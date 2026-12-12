@@ -1,5 +1,7 @@
 body {
+    font-family: 'Open Sans', sans-serif;
     background-color: #FFFDF7;
+    color: #244536;
 }
 
 h1 {
@@ -21,22 +23,77 @@ h3 {
 }
 
 p {
-    font-family: 'Open Sans', sans-serif;
+    
     font-size: 16px;
-    color: #244536;
+    
 }
 
+/* HEADER */
+
 header {
-    background-color: 244536;
-    text-align: left;
-    color: FFFFFF;
+    background-color:#244536;
+    color: #FFFDF7;
+    padding: 15px 40px;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.logo .site-name {
+    font-size: 20px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 .navigation {
-    font-family: 'Open Sans', sans-serif;
+    margin-left: auto;
+    margin-right: 30px;
+}
+
+.navigation ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #FFFDF7;
     font-size: 16px;
     font-weight: 600;
 }
+
+.navigation a:hover {
+    color: #C6A15B;
+}
+
+.contact-button {
+    background-color: #C6A15B;
+    color: #244536;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+}
+
 
 .card {
     background-color: #ECDAC8;
@@ -79,10 +136,51 @@ header {
     padding-right: 300px;
 }
 
+/* FOOTER */
+
 footer {
-    background-color: 244536;
-    text-align: left;
-    color: FFFFFF;
+    background-color: #244536;
+    color: #FFFDF7;
+    padding: 20px 40px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.footer-logo .site-name {
+    font-size: 20px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons img {
+    width: 40px;
+    height: 40px;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
 }
 
 .services {
