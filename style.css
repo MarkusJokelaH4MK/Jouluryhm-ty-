@@ -179,6 +179,21 @@ header {
     flex: 1;
 }
 
+/* Yhteystietojen kuvakkeet */
+
+.contact-section p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-section img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
 /* FOOTER */
 
 footer {
@@ -233,4 +248,89 @@ footer {
     padding: 40px;
     max-width: 1200px;
     margin: 0 auto;
+}
+
+/* TABLETTI */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        margin: 0;
+    }
+
+    .navigation ul {
+        justify-content: center;
+    }
+}
+
+
+/* MOBIILI */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    header {
+        padding: 20px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .logo .site-name {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .navigation {
+        margin: 0;
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .contact-button {
+        padding: 10px 20px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    .footer-logo .site-name {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
 }
