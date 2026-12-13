@@ -5,13 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Joulun palvelut</title>
     <link rel="stylesheet" href="style.css">
+    <!--Fontti Open Sans-->
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <!--Yläpalkki/navigaatio-->
     <header>
+    <div class="header-container">
 
+        <div class="logo">
+            <img src="images/logo.svg" alt="">
+                 <p class="site-name">Joulun Taikaa Kotona</p>
+        </div>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Etusivu</a></li>
+                <li><a href="palvelut.html">Palvelut</a></li>
+                <li><a href="tapahtumat.html">Tapahtumat</a></li>
+                <li><a href="yritys.html">Yritys</a></li>
+            </ul>
+        </nav>
+
+        <a href="#" class="contact-button">Ota yhteyttä</a>
+    </div>
     </header>
-
+    
+    <!--Hero-->
     <main>
         <section class="hero services-hero">
             <div class="hero-content">
@@ -21,8 +42,13 @@
 
         </section>
 
-
+        <section class="services-info">
+            <h2>Kaunis koti, joulukuusi kotiin vaivattomasti ja herkulliset ruoat valmiina kotiin.</h2>
+        </section>
+        
+        <!--Palvelukortit-->
         <section class="services">
+           
             <div class="card">
                 <img src="images/kuva_palvelukortti_joulukuusi.png" alt="Laadukkaita joulukuusia">
                 <h3>Joulukuusi kotiin</h3>
@@ -46,14 +72,28 @@
                 <h3>Joulupukki</h3>
                 <p>Luo unohtumattomia joulumuistoja ja kutsu joulupukki vierailemaan kotiisi.</p>
             </div>
-
         </section>
     </main>
 
-
+    <!--Footer-->
     <footer>
-        <p></p>
+            <div class="footer-container">
 
+                <div class="footer-logo">
+                    <img src="images/logo.svg" alt="">
+                    <p class="site-name">Joulun Taikaa Kotona</p>
+                </div>
+      
+            <div class="social-icons">
+                <a href="#">
+                    <img src="images/facebook.svg" alt="Facebook">
+                </a>
+
+                <a href="#">
+                    <img src="images/instagram.svg" alt="Instagram">
+                </a>
+            </div>
+            </div>
     </footer>
 </body>
 </html>

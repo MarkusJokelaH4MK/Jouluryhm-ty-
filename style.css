@@ -1,9 +1,11 @@
+/* Yhteinen body osio kaikille sivuille eli sivun väri ja fontti */
 body {
     font-family: 'Open Sans', sans-serif;
     background-color: #FFFDF7;
     color: #244536;
 }
 
+/* Fonttien perustiedot Visuaalinen ilme dokumentin mukaan */
 h1 {
     font-family: 'Open Sans', sans-serif;
     font-size: 40px;
@@ -23,13 +25,11 @@ h3 {
 }
 
 p {
-    
+    font-family: 'Open Sans', sans-serif;
     font-size: 16px;
-    
 }
 
 /* HEADER */
-
 header {
     background-color:#244536;
     color: #FFFDF7;
@@ -94,18 +94,25 @@ header {
     border-radius: 999px;
 }
 
+/* Palvelut sivun väliotsikko */
+.services-info {
+    text-align: center;
+}
 
+/* Korttien väri ja muoto */
 .card {
     background-color: #ECDAC8;
     border-radius: 10px;
     overflow: hidden;
 }
 
+/* Kortin otsikon muotoilu keskelle */
 .card h3,
 .card p {
     text-align: center;
 }
 
+/* Kortin kuvien muotoilut */
 .card img {
     width: 100%;
     height: 250px;
@@ -129,20 +136,20 @@ header {
     text-align: center;
 }
 
+/* Palvelut-sivun hero-osion asetukset */
 .services-hero {
     background-image: url("images/kuva_palvelut_hero.png");
-    background-size: cover;
-    background-position: center 60%;
+    background-size: 100% auto;
+    background-position: center 50%;
     background-repeat: no-repeat;
-    height: 300px;
+    min-height: 300px;
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    padding-right: 300px;
+    padding-inline: max(20px, calc((100% - 1200px) / 2));
 }
 
 /*yritys-sivu */ 
-
 .company-main {
     max-width: none;
     width: 100%;
@@ -159,7 +166,6 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    
 }
 
 .contact-section p {
@@ -180,7 +186,6 @@ header {
 }
 
 /* Yhteystietojen kuvakkeet */
-
 .contact-section p {
     display: flex;
     align-items: center;
@@ -195,7 +200,6 @@ header {
 }
 
 /* FOOTER */
-
 footer {
     background-color: #244536;
     color: #FFFDF7;
@@ -251,7 +255,6 @@ footer {
 }
 
 /* TABLETTI */
-
 @media (min-width: 769px) and (max-width: 1024px) {
 
     .header-container {
@@ -270,7 +273,6 @@ footer {
 
 
 /* MOBIILI */
-
 @media (max-width: 768px) {
 
     /* HEADER */
@@ -310,7 +312,6 @@ footer {
     }
 
     /* FOOTER */
-
     footer {
         padding: 20px;
     }
