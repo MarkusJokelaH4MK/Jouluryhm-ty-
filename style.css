@@ -269,6 +269,18 @@ footer {
     .navigation ul {
         justify-content: center;
     }
+
+    /* palvelut osion responsiivisuus */
+    .services {
+        grid-template-columns: 1fr;
+    }
+    .services-hero {
+        min-height: 250px;
+        background-position: 30% center;
+        justify-content: center;
+        padding: 20px;
+    }
+
 }
 
 
@@ -309,6 +321,16 @@ footer {
 
     .contact-button {
         padding: 10px 20px;
+    }
+    /* palvelut osion responsiivisuus */
+    .services {
+        grid-template-columns: 1fr;
+    }
+    .services-hero {
+        min-height: 250px;
+        background-position: 30% center;
+        justify-content: flex-end;
+        padding: 20px;
     }
 
     /* FOOTER */
