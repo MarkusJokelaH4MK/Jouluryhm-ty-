@@ -124,6 +124,20 @@ header {
     display: block;
 }
 
+/* Palvelut sivun nappulat */
+.information-button {
+    background-color: #244536;
+    color: #FFFDF7;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+}
+
 .card:hover {
     transform: translateY(-8px) scale(1.02);
     box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
