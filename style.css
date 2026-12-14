@@ -88,7 +88,7 @@ header {
 }
 
 .contact-button {
-    background-color: #C6A15B;
+    background-color: #ECDAC8;
     color: #244536;
     font-size: 16px;
     font-weight: 600;
@@ -186,6 +186,7 @@ header {
     width: 100%;
     height: 300px;
     min-height: 0;
+    box-sizing: border-box;
 
     display: flex;
     justify-content: center;
@@ -234,7 +235,7 @@ header {
 footer {
     background-color: #244536;
     color: #FFFDF7;
-    padding: 20px 40px;
+    padding: 15px 40px;
 }
 
 .footer-container {
@@ -260,6 +261,7 @@ footer {
     font-size: 20px;
     font-weight: 600;
     white-space: nowrap;
+    margin: 0;
 }
 
 .social-icons {
@@ -389,26 +391,47 @@ footer {
     .social-icons {
         justify-content: center;
     }
-}
 
 /* YRITYS-SIVUN RESPONSIIVISUUS */
 
-@media (max-width: 768px) {
+    /* HERO */
 
-    .company-hero {
-        height: 220px;
+    .hero.company-hero {
+         height: 220px;
+        min-height: 0;
+        background-size: cover;
+        background-position: center;
         padding: 20px;
     }
 
-    .company-hero h1 {
-        font-size: 30px;
+    .company-hero .hero-content {
+        text-align: center;
+        max-width: 100%;
     }
+
+    .company-hero h1 {
+        font-size: 26px;
+    }
+
+    .company-hero p {
+        font-size: 16px;
+    }
+
+    /* YRITYKSEN TIEDOT */
 
     .company-info {
         flex-direction: column;
         gap: 30px;
+        margin: 30px auto;
         padding: 0 20px;
     }
+
+    .info-section,
+    .contact-section {
+        width: 100%;
+    }
+
+    /* YHTEYSTIEDOT */
 
     .contact-section p {
         overflow-wrap: anywhere;
