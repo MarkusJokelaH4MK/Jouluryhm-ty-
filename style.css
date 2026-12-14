@@ -362,10 +362,25 @@ footer {
         grid-template-columns: 1fr;
     }
     .services-hero {
-        min-height: 250px;
-        background-position: 30% center;
-        justify-content: flex-end;
+        min-height: 220px;
+        background-position: center;
+        justify-content: flex-start;
+        align-items: flex-start;
         padding: 20px;
+        background-size: cover;
+        display: flex;
+    }
+    .services-hero .hero-content {
+        width: 70%;
+        text-align: right;
+        margin-left: auto;
+        align-self: flex-start;
+        margin-right: 0;
+    }
+
+    .information-button {
+        padding: 10px 12px;
+        text-align: center;
     }
 
     /* Responsiivisuus FOOTER */
