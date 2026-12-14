@@ -357,3 +357,175 @@ footer {
         justify-content: center;
     }
 }
+
+
+/* ETUSIVU */
+
+/* Aktiivinen linkki navigaatiossa */
+.navigation a.active {
+    color: #C6A15B;
+}
+
+/* Etusivun Hero-osio */
+.hero {
+    position: relative;
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center right;
+    z-index: 0;
+}
+
+/* Vaalea liukuväri vasemmalta, jotta teksti erottuu hyvin */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(255, 253, 247, 0.94) 35%, rgba(255, 253, 247, 0.2) 70%);
+    z-index: 1;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.hero-content p {
+    margin: 0 0 28px 0;
+    font-size: 18px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 26px;
+    border-radius: 999px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: #244536;
+    color: #FFFDF7;
+    border: 2px solid #244536;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #244536;
+    border: 2px solid #244536;
+}
+
+/* Etusivun kolme palvelukorttia */
+.cards-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 40px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.maincard {
+    background-color: #ECDAC8;
+    border-radius: 10px;
+    padding: 45px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.maincard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.maincard img {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 18px;
+}
+
+.maincard h3 {
+    margin: 0 0 10px 0;
+}
+
+.maincard p {
+    margin: 0 0 20px 0;
+    line-height: 1.5;
+}
+
+.card-link {
+    margin-top: auto;
+    color: #244536;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+/* Etusivun responsiivisuus */
+@media (max-width: 768px) {
+    .hero-inner {
+        padding: 30px 20px;
+    }
+
+    .hero-overlay {
+        background: rgba(255, 253, 247, 0.85);
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .cards-section {
+        padding: 0 20px;
+        margin: 30px auto;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
