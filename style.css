@@ -154,14 +154,30 @@ header {
     box-sizing: border-box;
 }
 
-/* Kortin kuva */
+/* Tapahtumat-kortin kuva */
 .events-grid .card-image {
     height: 400px;
 }
 
-/* Kortin sisältö */
+/* Tapahtumat-kortin sisältö */
 .events-grid .card-content {
     padding: 30px;
+}
+
+/*Tapahtumat-kortin ikonit*/
+
+
+.events-grid .event-information {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.events-grid .event-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
 }
 
 
@@ -193,7 +209,7 @@ header {
     display: block;
 }
 
-/* Palvelut sivun nappulat */
+/* Palvelut ja tapahtumat-sivun nappulat */
 .information-button {
     background-color: #244536;
     color: #FFFDF7;
