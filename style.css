@@ -373,10 +373,10 @@ footer {
     .services {
         grid-template-columns: 1fr;
     }
-    .services-hero {
+    .hero.services-hero {
         min-height: 250px;
         background-position: 30% center;
-        justify-content: center;
+        justify-content: flex-end;
         padding: 20px;
     }
 
